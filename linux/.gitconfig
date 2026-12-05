@@ -1,6 +1,6 @@
 [user]
-name = bright
-email = bright@gmail.com
+name = beacoder
+email = chenhuming@gmail.com
 [alias]
 alias = !git config --global --list | grep ^alias
 br = branch
